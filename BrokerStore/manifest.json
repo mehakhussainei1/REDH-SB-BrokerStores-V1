@@ -1,0 +1,82 @@
+{
+    "name": "BrokerStore",
+    "fantasyName": "Broker Store Front",
+    "vendor": "ei1",
+    "version": "1.0.0",
+    "type": "extension",
+    "target": "SCA,SCS",
+    "target_version": {
+        "SCA": ">=20.2.0",
+        "SCS": ">=20.2.0"
+    },
+    "description": "An example extension to demonstrate SuiteCommerce customizations",
+    "skins": [],
+    "templates": {
+        "application": {
+            "shopping": {
+                "files": [
+                    "Modules/Main/Templates/empty.tpl",
+                    "Modules/Main/Templates/brokerstore_standard_page.tpl",
+                    "Modules/Main/Templates/brokerstore_landingpage_main.tpl"
+                ]
+            },
+            "checkout": {
+                "files": [
+                    "Modules/Main/Templates/empty.tpl",
+                    "Modules/Main/Templates/brokerstore_standard_page.tpl",
+                    "Modules/Main/Templates/brokerstore_landingpage_main.tpl"
+                ]
+            },
+            "myaccount": {
+                "files": [
+                    "Modules/Main/Templates/empty.tpl",
+                    "Modules/Main/Templates/brokerstore_standard_page.tpl",
+                    "Modules/Main/Templates/brokerstore_landingpage_main.tpl"
+                ]
+            }
+        }
+    },
+    "javascript": {
+        "entry_points": {
+            "shopping": "Modules/Main/JavaScript/BrokerStore.ei1.LandingPage.Main.js",
+            "checkout": "Modules/Main/JavaScript/BrokerStore.ei1.LandingPage.Main.js",
+            "myaccount": "Modules/Main/JavaScript/BrokerStore.ei1.LandingPage.Main.js"
+        },
+        "application": {
+            "shopping": {
+                "files": [
+                    "Modules/Main/JavaScript/BrokerStore.ei1.LandingPage.Main.View.js",
+                    "Modules/Main/JavaScript/BrokerStore.ei1.LandingPage.Main.js",
+                    "Modules/Main/JavaScript/BrokerStore.ei1.StandardPage.View.js",
+                    "Modules/Main/JavaScript/BrokerStore.ei1.Model.js",
+                    "Modules/Main/JavaScript/BrokerStore.ei1.RouterWrapper.View.js"
+                ]
+            },
+            "checkout": {
+                "files": [
+                    "Modules/Main/JavaScript/BrokerStore.ei1.LandingPage.Main.View.js",
+                    "Modules/Main/JavaScript/BrokerStore.ei1.LandingPage.Main.js",
+                    "Modules/Main/JavaScript/BrokerStore.ei1.StandardPage.View.js",
+                    "Modules/Main/JavaScript/BrokerStore.ei1.Model.js",
+                    "Modules/Main/JavaScript/BrokerStore.ei1.RouterWrapper.View.js"
+                ]
+            },
+            "myaccount": {
+                "files": [
+                    "Modules/Main/JavaScript/BrokerStore.ei1.LandingPage.Main.View.js",
+                    "Modules/Main/JavaScript/BrokerStore.ei1.LandingPage.Main.js",
+                    "Modules/Main/JavaScript/BrokerStore.ei1.StandardPage.View.js",
+                    "Modules/Main/JavaScript/BrokerStore.ei1.Model.js",
+                    "Modules/Main/JavaScript/BrokerStore.ei1.RouterWrapper.View.js"
+                ]
+            }
+        }
+    },
+    "local_folder": "Workspace/BrokerStore",
+    "suitescript2": {
+        "files": [
+            "Modules/Main/SuiteScript2/BrokerStore.ei1.Service.ss",
+            "Modules/Main/SuiteScript2/BrokerStore.ei1.Model.js"
+        ]
+    }
+}
